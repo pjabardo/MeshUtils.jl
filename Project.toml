@@ -1,0 +1,13 @@
+name = "MeshUtils"
+uuid = "825731a2-0c34-4050-a550-88edeb6d9787"
+authors = ["= <pjabardo@ipt.br> and contributors"]
+version = "1.0.0-DEV"
+
+[compat]
+julia = "1.11"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
